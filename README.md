@@ -31,20 +31,6 @@ currently_exploring:
   - Open Source Development
 ```
 
-### 🎯 Selected Work
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[AWS-Cloud-Threat-Detection-Lab](https://github.com/Jhesse00/AWS-Cloud-Threat-Detection-Lab)** | Honeypot telemetry into CloudWatch with documented IoCs and incident playbooks | AWS · Python |
-| **[resurrect](https://github.com/Jhesse00/resurrect)** | Evidence-driven Windows VM recovery, controlled from macOS | Python · Windows |
-| **[endpoint-triage-pro](https://github.com/Jhesse00/endpoint-triage-pro)** | Turns endpoint artifacts into an incident-response timeline | TypeScript · Electron |
-| **[bounty-hunter](https://github.com/Jhesse00/bounty-hunter)** | Policy-gated reconnaissance and monitoring for authorized bounty work | Python |
-| **[portfolio](https://johannehesse.dev)** | Personal site and project index | React · TypeScript |
-
-### 🤝 Open Source
-
-Contributed fixes upstream to [dalfox](https://github.com/hahwul/dalfox) and [iptvnator](https://github.com/4gray/iptvnator). Bug reports, reproduction steps, and patches welcome on any repo above.
-
 ### 🛠️ Languages & Tools
 
 <div align="center">
